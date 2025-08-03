@@ -1,0 +1,24 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Jupyter & notebook checkpoints
+.ipynb_checkpoints/
+
+# Model and data files
+*.h5
+*.pt
+*.ckpt
+*.pkl
+*.npz
+*.zip
+*.log
+*.wav
+*.mp3
+
+# System files
+.DS_Store
+
+# Virtual environment
+venv/
+.env
